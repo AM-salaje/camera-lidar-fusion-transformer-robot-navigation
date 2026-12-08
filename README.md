@@ -12,8 +12,8 @@ and I will publish the code when it comes out. For now, this page shows the mode
 ![NavEncoder evaluation run in Gazebo](media/demo.gif)
 
 The robot has to reach the red disc while the white cylinders move around the arena.
-The GIF plays at 4x speed. You can also watch the full run here (52 s at 4x speed, about 3.5 minutes in real time):
-[navencoder_evaluation_x4.mp4](media/navencoder_evaluation_x4.mp4).
+The GIF shows the full evaluation run at 4x speed (52 s, about 3.5 minutes in real time).
+The same run as a video file: [navencoder_evaluation_x4.mp4](media/navencoder_evaluation_x4.mp4).
 
 ## How it works
 
