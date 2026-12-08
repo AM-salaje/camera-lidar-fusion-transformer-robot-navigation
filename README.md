@@ -5,7 +5,7 @@ around moving obstacles. I train it end-to-end with reinforcement learning (SAC)
 and it runs in real time on a Raspberry Pi 3 B+.
 
 This was the main part of my PhD at IRSEEM (Rouen, France). A journal paper is in preparation,
-and I will publish the code when it comes out. For now, this page shows the model, a recorded run and the results.
+and I will publish the code when it comes out. For now, this page shows the model, a recorded run and some results.
 
 ## Demo
 
@@ -33,7 +33,7 @@ The goal (distance and angle), the last command and the distance to the closest 
 It picks the tokens that matter for reaching that goal, and the result is the state the actor uses
 to output linear and angular velocity. The critic loss trains the whole encoder, end to end.
 
-## Results
+## Results at glance
 
 Both models were trained for only 500 episodes, with the same setup.
 
